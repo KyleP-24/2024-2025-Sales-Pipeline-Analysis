@@ -1,10 +1,11 @@
 # 2024-2025 Sales Pipeline Analysis
 
 **Goals of project:**\
-&emsp;&emsp;Data Analysis Portfolio project that seeks to understand the efficiency of an example Company's Sales process through its Sales Pipeline.  
+&emsp;&emsp;Data Analysis Portfolio project that seeks to understand the efficiency of an example company's sales process through its sales pipeline.  
 	
 **Data Source:**\
-&emsp;&emsp;*(Kaggle Salesforce Data Set link add here)*
+&emsp;&emsp; [Kaggle Sample Sales CRM Data](https://www.kaggle.com/datasets/sushicatsan/sample-sales-crm-data)
+
 
 **Tools used:**\
 &emsp;&emsp;- SQL for Querying and Pre-processing\
@@ -13,4 +14,4 @@
 &emsp;&emsp;- PowerBI for Dashboard and Metric generation
 	
 **Summary:**\
-&emsp;&emsp;*(Medium Site-link add here)*
+&emsp;&emsp; [2024-2025 Sales Pipeline Efficiency Analysis](https://medium.com/p/d6dcb6ffda68/edit)
