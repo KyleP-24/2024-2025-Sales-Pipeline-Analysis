@@ -84,7 +84,6 @@ select
 	O.account_id,
 	O.owner_id,
 	O.amount,
-	convert(float, O.amount) * (convert(float, O.probability) / 100)  as 'Expected_Revenue',
 	datediff(day,L.created_date,O.Close_date) as 'Sales_Cycle_Length'
 
 from SFsales.dbo.Opportunity O
@@ -93,6 +92,22 @@ join SFsales.dbo.lead_ L on L.converted_opportunity_id = O.id
 where 1=1
 and datediff(day,L.created_date,O.Close_date) >= 0
 and cast(O.Close_date as date) between '1/1/2024' and '12/31/2025'
+
+-- FactOrd Table
+-- For Generating Net Revenue
+select
+	O.id,
+	sum(convert(float,I.line_total) * (1 - convert(float,I.discount_pct) / 100)) as 'Net Revenue'
+
+from SFsales.dbo.order_ Ord
+join SFsales.dbo.order_items I on Ord.id = I.order_id
+join SFsales.dbo.opportunity O on Ord.Opportunity_id = O.id
+join SFsales.dbo.Lead_ L on L.converted_opportunity_id = O.id
+
+where 1=1
+and datediff(day,L.created_date,O.Close_date) >= 0
+and cast(O.Close_date as date) between '1/1/2024' and '12/31/2025'
+group by O.id
 
 -- DimOpp Table
 select
