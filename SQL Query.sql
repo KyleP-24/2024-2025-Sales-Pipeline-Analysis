@@ -9,7 +9,7 @@ and cast(O.close_date as date) between '1/1/2024' and '12/31/2025'
 -- Identify Pipeline Stages and total Opportunities per Stage
 select 
 	O.Stage_Name, 
-	count(O.id)
+	count(O.id) as 'Total_per_stage'
 	
 from SFsales.dbo.Opportunity O
 
