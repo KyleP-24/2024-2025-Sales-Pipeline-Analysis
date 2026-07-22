@@ -1,4 +1,4 @@
-# 2024-2025 Sales Pipeline Analysis
+# 2024-2025 Sales Pipeline Efficiency Analysis
 
 **Goals of project:**\
 &emsp;&emsp;Data Analysis Portfolio project that seeks to understand the efficiency of an example company's sales process through its sales pipeline.  
