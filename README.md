@@ -1,7 +1,7 @@
 # 2024-2025 Sales Pipeline Efficiency Analysis
 
 **Goals of project:**\
-&emsp;&emsp;Data Analysis Portfolio project that seeks to understand the efficiency of an example company's sales process through its sales pipeline.  
+&emsp;&emsp;Data Analysis Portfolio project that seeks to understand the efficiency of an example company's sales pipeline through analysis of Pipeline Velocity and its contributors. 
 	
 **Data Source:**\
 &emsp;&emsp; [Kaggle Sample Sales CRM Data](https://www.kaggle.com/datasets/sushicatsan/sample-sales-crm-data)
