@@ -14,4 +14,4 @@
 &emsp;&emsp;- PowerBI for Dashboard and Metric generation
 	
 **Summary:**\
-&emsp;&emsp; [2024-2025 Sales Pipeline Efficiency Analysis](https://medium.com/p/d6dcb6ffda68/edit)
+&emsp;&emsp; [2024-2025 Sales Pipeline Efficiency Analysis](https://medium.com/@kyle.parreno24/2024-2025-sales-pipeline-efficiency-analysis-d6dcb6ffda68?postPublishedType=repub)
